@@ -27,7 +27,7 @@ Rules determine how tabs are grouped and colored.
 | `server` | Server name pattern (SQL LIKE syntax: `%` wildcard). |
 | `database` | Database name pattern. |
 | `priority` | Evaluation order (lowest matches first). |
-| `colorIndex` | 0-15 (See [Color Reference](Color-Reference.md)). |
+| `colorIndex` | 0-15 (See [Color Reference](Color-Reference)). |
 
 ## Example
 
