@@ -1,6 +1,8 @@
 The configuration file is located at `%USERPROFILE%\Documents\SSMS EnvTabs\TabGroupConfig.json`.
 
-Open it via **Tools** > **EnvTabs: Configure Rules...**.
+> You can view the default TabGroupConfig.json [here](https://github.com/Blake-goofy/SSMS-EnvTabs/blob/main/SSMS%20EnvTabs/DefaultTabGroupConfig.json)
+
+Once installed, open it via **Tools** > **EnvTabs: Configure Rules...**.
 
 ![EnvTabs: Configure Rules...](./images/configure-rules-btn.png)
 
