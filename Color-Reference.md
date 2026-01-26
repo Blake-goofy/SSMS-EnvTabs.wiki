@@ -1,6 +1,6 @@
 SSMS EnvTabs supports 16 distinct colors for tab grouping. You can assign these colors to different servers or databases using the `colorIndex` property in your configuration.
 
-![SSMS EnvTabs Colors](../images/colors.png)
+![SSMS EnvTabs Colors](./images/colors.png)
 
 ## Available Colors
 

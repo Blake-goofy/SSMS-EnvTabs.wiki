@@ -1,5 +1,3 @@
-# Documentation
-
 Welcome to the SSMS EnvTabs Wiki.
 
 ## User Guides

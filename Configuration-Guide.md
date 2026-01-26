@@ -2,6 +2,8 @@ The configuration file is located at `%USERPROFILE%\Documents\SSMS EnvTabs\TabGr
 
 Open it via **Tools** > **EnvTabs: Configure Rules...**.
 
+![EnvTabs: Configure Rules...](./images/configure-rules-btn.png)
+
 ## Settings
 
 | Setting | Type | Description |
@@ -23,7 +25,7 @@ If you encounter issues, you can inspect the runtime log.
 
 When `enableConfigurePrompt` is true and a new rule is automatically created, you will see this prompt:
 
-![Auto-Configuration Prompt](../images/config-prompt.png)
+![Auto-Configuration Prompt](./images/config-prompt.png)
 
 The rule is created immediately with default values before the prompt appears. The buttons allow you to modify or accept it:
 

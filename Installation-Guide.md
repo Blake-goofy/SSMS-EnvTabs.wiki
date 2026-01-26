@@ -29,7 +29,7 @@
 
 OR use the settings within the document window:
 
-![Enable Regex Coloring](../images/regular-expressions-tabs.png)
+![Enable Regex Coloring](./images/regular-expressions-tabs.png)
 
 ## Verification
 
