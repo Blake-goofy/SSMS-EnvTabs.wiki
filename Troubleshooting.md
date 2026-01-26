@@ -25,7 +25,7 @@ If you are trying to install a new version and get an error saying the extension
 This generally means you are trying to install the same (or older) version than what is currently installed.
 
 1.  **Check Version**: Ensure you are running the installer for the **latest version** (not an old download).
-2.  **Uninstall via Command Line**: Open PowerShell and run the following to force remove the old version (adjust path as needed):
+2.  **Uninstall via PowerShell**: Open PowerShell and run the following to force remove the old version (adjust path as needed):
 
     ```powershell
     & "C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\IDE\VSIXInstaller.exe" /uninstall:SSMS_EnvTabs.20d4f774-2a12-403b-a25d-1ce263e878d7
