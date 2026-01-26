@@ -5,19 +5,13 @@
 
 ## Installation
 
-### 1. VSIX Installer (Recommended)
+### VSIX Installer
 
 1. Download the latest `.vsix` from [Releases](https://github.com/Blake-goofy/SSMS-EnvTabs/releases).
 2. **Close SSMS**.
 3. Run the `.vsix` installer.
 4. Click **Install**.
 5. Restart SSMS.
-
-### 2. Manual Installation
-
-1. Open `%LocalAppData%\Microsoft\SQL Server Management Studio\<version>\Extensions`.
-2. Extract the VSIX (it's a zip file) into a new subfolder.
-3. Restart SSMS.
 
 ## Post-Installation Configuration
 
