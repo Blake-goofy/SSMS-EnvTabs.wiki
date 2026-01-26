@@ -7,7 +7,7 @@ SSMS EnvTabs uses **SQL LIKE** syntax for matching.
 | `%` | Any text (0+ chars) | `PROD%` matches `PROD`, `PROD-01` |
 | `_` | Single character | `SQL_1` matches `SQL01`, `SQLA1` |
 
-*Matching is typically case-insensitive.*
+*Matching is case-insensitive.*
 
 ## Common Patterns
 
