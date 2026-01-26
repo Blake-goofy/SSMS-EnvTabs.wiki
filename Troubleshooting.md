@@ -14,6 +14,32 @@
 4.  **Restart**: Restart SSMS after enabling coloring.
 5.  **Valid Index**: Ensure `colorIndex` is 0-15.
 
-## Issues?
+## Installation Errors
 
-Check the log at `%LocalAppData%\SSMS EnvTabs\runtime.log`.
+### "Already Installed" Error
+
+If you are trying to install a new version and get an error saying the extension is already installed:
+
+![Already Installed Error](./images/already-installed.png)
+
+This generally means you are trying to install the same (or older) version than what is currently installed.
+
+1.  **Check Version**: Ensure you are running the installer for the **latest version** (not an old download).
+2.  **Uninstall via Command Line**: Open PowerShell and run the following to force remove the old version (adjust path as needed):
+
+    ```powershell
+    & "C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\IDE\VSIXInstaller.exe" /uninstall:SSMS_EnvTabs.20d4f774-2a12-403b-a25d-1ce263e878d7
+    ```
+
+3.  **Restart SSMS** and run the installer again.
+
+## General Issues (Post-Installation)
+
+If you have successfully installed the extension but are experiencing issues, please check the runtime log.
+
+**Important**: Logging is disabled by default to improve performance. You must enable it in your configuration file.
+
+1.  Open your configuration: **Tools** > **EnvTabs: Configure Rules...**.
+2.  In the JSON file, ensure `"enableLogging": true`.
+3.  Reproduce the issue.
+4.  Inspect the log file at `%LocalAppData%\SSMS EnvTabs\runtime.log`.
