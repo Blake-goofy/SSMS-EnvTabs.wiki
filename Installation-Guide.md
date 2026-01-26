@@ -5,8 +5,6 @@
 
 ## Installation
 
-### VSIX Installer
-
 1. Download the latest `.vsix` from [Releases](https://github.com/Blake-goofy/SSMS-EnvTabs/releases).
 2. **Close SSMS**.
 3. Run the `.vsix` installer.
