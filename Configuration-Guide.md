@@ -1,12 +1,17 @@
+# Configuration Guide
+
 The configuration file is located at `%USERPROFILE%\Documents\SSMS EnvTabs\TabGroupConfig.json`.
-
-> You can view the default TabGroupConfig.json [here](https://github.com/Blake-goofy/SSMS-EnvTabs/blob/main/SSMS%20EnvTabs/DefaultTabGroupConfig.json)
-
-Once installed, open it via **Tools** > **EnvTabs: Configure Rules...**.
+Open it via **Tools** > **EnvTabs: Configure Rules...**.
 
 ![EnvTabs: Configure Rules...](./images/configure-rules-btn.png)
 
-## Settings
+## Documentation Sections
+
+*   **[Group Rules](Group-Rules)**: Defining server/database patterns, priorities, and colors.
+*   **[Tab Text Settings](Tab-Text-Settings)**: Recommended SSMS settings for cleaner tabs.
+*   **[Troubleshooting](Troubleshooting)**: Logging and common issues.
+
+## Global Settings
 
 | Setting | Type | Description |
 |---|---|---|
@@ -16,56 +21,15 @@ Once installed, open it via **Tools** > **EnvTabs: Configure Rules...**.
 | `enableConfigurePrompt` | Bool | Prompt to edit config after auto-creating a rule. |
 | `enableLogging` | Bool | Enables debug logging to helps troubleshooting issues. |
 
-## Troubleshooting & Logging
+## Prompts
 
-If you encounter issues, you can inspect the runtime log.
+### Server Alias
+When connecting to a new server, you may see this prompt:
 
-- **Log File Location**: `%LocalAppData%\SSMS EnvTabs\runtime.log`
-- **Enable Logging**: Ensure `"enableLogging": true` is set in your config `settings`.
+![Server Alias Prompt](./images/server-alias-prompt.png)
 
-### Auto-Configuration Prompt
+### New Rule Created
+Next, you will be prompted to edit when a new rule is automatically created.
 
-When `enableConfigurePrompt` is true and a new rule is automatically created, you will see this prompt:
+![Auto-Configuration Prompt](./images/config-prompt-colors.png)
 
-![Auto-Configuration Prompt](./images/config-prompt.png)
-
-The rule is created immediately with default values before the prompt appears. The buttons allow you to modify or accept it:
-
-- **Save**: Updates the rule with any changes you made to the Name or Color.
-- **Cancel**: Closes the prompt. The rule remains active with its default values (Auto-generated Name and next available Color).
-- **Open Config**: Saves your changes and immediately opens the `TabGroupConfig.json` file for advanced editing.
-
-## Group Rules
-
-Rules determine how tabs are grouped and colored.
-
-| Field | Description |
-|---|---|
-| `groupName` | The prefix for the tab name (e.g., "Prod"). |
-| `server` | Server name pattern (SQL LIKE syntax: `%` wildcard). |
-| `database` | Database name pattern. |
-| `priority` | Evaluation order (lowest matches first). |
-| `colorIndex` | 0-15 (See [Color Reference](Color-Reference.md)). |
-
-## Example
-
-```json
-{
-  "groups": [
-    {
-      "groupName": "Prod",
-      "server": "%PROD%",
-      "database": "%",
-      "priority": 10,
-      "colorIndex": 3
-    },
-    {
-      "groupName": "QA",
-      "server": "%QA%",
-      "database": "%",
-      "priority": 20,
-      "colorIndex": 1
-    }
-  ]
-}
-```
