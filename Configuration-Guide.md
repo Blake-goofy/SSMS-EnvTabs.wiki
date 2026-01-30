@@ -20,6 +20,28 @@ Open it via **Tools** > **EnvTabs: Configure Rules...**.
 | `autoConfigure` | String | Auto-create rules for new connections: `"off"`, `"server"`, `"server db"`. |
 | `enableConfigurePrompt` | Bool | Prompt to edit config after auto-creating a rule. |
 | `enableLogging` | Bool | Enables debug logging to helps troubleshooting issues. |
+| `newQueryRenameStyle` | String | Format for renaming **new/unsaved** query tabs. Supports `[groupName]` and `[#]` (or plain `#`) placeholders. |
+
+## New Query Rename Style
+
+Use `newQueryRenameStyle` to control how new/unsaved tabs are named. The following tokens are supported:
+
+- `[groupName]`: The matched group name.
+- `[#]` (or `#`): The per-group sequence number.
+
+### Examples
+- `groupName1`
+```json
+{
+	"newQueryRenameStyle": "[groupName][#]"
+}
+```
+- `1. groupName`
+```json
+{
+	"newQueryRenameStyle": "[#]. [groupName]"
+}
+```
 
 ## Prompts
 
