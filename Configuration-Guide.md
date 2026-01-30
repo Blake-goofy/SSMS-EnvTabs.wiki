@@ -19,6 +19,7 @@ Open it via **Tools** > **EnvTabs: Configure Rules...**.
 | `enableAutoColor` | Bool | Colors tabs based on rules (requires SSMS 22.0+). |
 | `autoConfigure` | String | Auto-create rules for new connections: `"off"`, `"server"`, `"server db"`. |
 | `enableConfigurePrompt` | Bool | Prompt to edit config after auto-creating a rule. |
+| `enableConnectionPolling` | Bool | Polls SSMS for connection changes so tabs update when you switch databases/servers. |
 | `enableLogging` | Bool | Enables debug logging to helps troubleshooting issues. |
 | `newQueryRenameStyle` | String | Format for renaming **new/unsaved** query tabs. Supports `[groupName]` and `[#]` (or plain `#`) placeholders. |
 
