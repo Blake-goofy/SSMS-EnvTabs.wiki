@@ -16,7 +16,7 @@ EnvTabs writes rules into the `ColorByRegexConfig.txt` file which SSMS reads. It
 
 ## How It Works
 
-1.  **File Matching**: The regex matches the filenames of the tabs currently open in your group (e.g., `equ2vgkv.sql`). This ensures the rule survives even if you move the file or change paths.
+1.  **File Matching**: The regex matches the filenames of the tabs currently open in your group (e.g., `equ2vgkv..sql`). This ensures the rule survives even if you move the file or change paths.
 2.  **Color Hashing**: SSMS determines the tab color by hashing the **entire regex line**.
 3.  **The Salt**: EnvTabs appends a comment `(?#salt:N)` to the regex.
     *   Comments are ignored by the regex engine (matching behavior doesn't change).
