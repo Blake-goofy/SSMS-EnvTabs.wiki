@@ -1,5 +1,3 @@
-# Group Rules
-
 Rules determine how tabs are grouped, named, and colored. You define these in your `TabGroupConfig.json` file.
 
 ## Rule Structure
