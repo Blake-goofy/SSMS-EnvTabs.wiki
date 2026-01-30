@@ -15,7 +15,7 @@ Open it via **Tools** > **EnvTabs: Configure Rules...**.
 
 | Setting | Type | Description |
 |---|---|---|
-| `enableAutoRename` | Bool | Renames `SQLQueryX.sql` tabs to `GroupName-#` (e.g., `Prod-1`). |
+| `enableAutoRename` | Bool | Auto-renames **new/unsaved** query tabs (temporary `SQLQueryX.sql`) using `newQueryRenameStyle`. |
 | `enableAutoColor` | Bool | Colors tabs based on rules (requires SSMS 22.0+). |
 | `autoConfigure` | String | Auto-create rules for new connections: `"off"`, `"server"`, `"server db"`. |
 | `enableConfigurePrompt` | Bool | Prompt to edit config after auto-creating a rule. |
