@@ -1,5 +1,3 @@
-# How it Works
-
 SSMS EnvTabs reuses the built-in **Color Tabs by Regex** feature in SSMS, but gives it deterministic, rule-based control using a computed "salt".
 
 ## The Generated Regex
