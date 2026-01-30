@@ -1,5 +1,3 @@
-# Manual Regex Rules
-
 Manual regex rules let you add your own ColorByRegex patterns on top of the auto-generated rules. Use these when you want explicit regex control (for example, matching a specific filename or path shape that isn’t tied to a connection group).
 
 Add entries under `manualRegexLines` in `TabGroupConfig.json`.
