@@ -18,6 +18,8 @@ Open it via **Tools** > **EnvTabs: Configure Rules...**.
 | `autoConfigure` | String | Auto-create rules for new connections: `"off"`, `"server"`, `"server db"`. |
 | `enableConfigurePrompt` | Bool | Prompt to edit config after auto-creating a rule. |
 | `enableConnectionPolling` | Bool | Polls SSMS for connection changes so tabs update when you switch databases/servers. |
+| `enableColorWarning` | Bool | Shows a warning when tab coloring is disabled or unsupported. |
+| `enableServerAliasPrompt` | Bool | Prompts to add a server alias when connecting to a new server. |
 | `enableLogging` | Bool | Enables debug logging to helps troubleshooting issues. |
 | `newQueryRenameStyle` | String | Format for renaming **new/unsaved** query tabs. Supports `[groupName]` and `[#]` (or plain `#`) placeholders. |
 
@@ -54,3 +56,7 @@ Next, you will be prompted to edit when a new rule is automatically created.
 
 ![Auto-Configuration Prompt](./images/config-prompt-colors.png)
 
+### Color Already Assigned Warning
+If you try to assign a color index that is already used by another connection group, EnvTabs will warn you so you can decide whether to reuse the color or adjust your rules.
+
+![Color Already Assigned Warning](./images/already-assigned.png)
