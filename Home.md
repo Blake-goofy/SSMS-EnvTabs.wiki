@@ -3,6 +3,7 @@ Welcome to the SSMS EnvTabs Wiki.
 ## User Guides
 
 - **[Installation](Installation-Guide)**: Setup and requirements.
+- **[Updating](Updating)**: How updates work and how to check manually.
 - **[Configuration](Configuration-Guide)**: Global settings and prompts.
 - **[Group Rules](Group-Rules)**: Creating rules for your servers.
 - **[Manual Regex Rules](Manual-Regex)**: Advanced regex matching overrides.

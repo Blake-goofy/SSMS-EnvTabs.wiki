@@ -1,7 +1,7 @@
 The configuration file is located at `%USERPROFILE%\Documents\SSMS EnvTabs\TabGroupConfig.json`.
 Open it via **Tools** > **EnvTabs: Configure Rules...**.
 
-![EnvTabs: Configure Rules...](./images/configure-rules-btn.png)
+![EnvTabs: Configure Rules...](./images/tools-buttons.png)
 
 ## Documentation Sections
 
@@ -20,6 +20,7 @@ Open it via **Tools** > **EnvTabs: Configure Rules...**.
 | `enableConnectionPolling` | Bool | Polls SSMS for connection changes so tabs update when you switch databases/servers. |
 | `enableColorWarning` | Bool | Shows a warning when tab coloring is disabled or unsupported. |
 | `enableServerAliasPrompt` | Bool | Prompts to add a server alias when connecting to a new server. |
+| `enableUpdateChecks` | Bool | Checks GitHub Releases for new versions and notifies you in SSMS. |
 | `enableLogging` | Bool | Enables debug logging to helps troubleshooting issues. |
 | `newQueryRenameStyle` | String | Format for renaming **new/unsaved** query tabs. Supports `[groupName]` and `[#]` (or plain `#`) placeholders. |
 
