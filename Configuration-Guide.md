@@ -22,14 +22,14 @@ Open it via **Tools** > **EnvTabs: Configure Rules...**.
 | `enableServerAliasPrompt` | Bool | Prompts to add a server alias when connecting to a new server. |
 | `enableUpdateChecks` | Bool | Checks GitHub Releases for new versions and notifies you in SSMS. |
 | `enableLogging` | Bool | Enables debug logging to troubleshoot issues. |
-| `newQueryRenameStyle` | String | Format for renaming **new/unsaved** query tabs. Supports `[groupName]` and `[#]` (or plain `#`) placeholders. |
+| `newQueryRenameStyle` | String | Format for renaming **new/unsaved** query tabs. Supports `[groupName]` and `[#]` placeholders. |
 
 ## New Query Rename Style
 
 Use `newQueryRenameStyle` to control how new/unsaved tabs are named. The following tokens are supported:
 
 - `[groupName]`: The matched group name.
-- `[#]` (or `#`): The per-group sequence number.
+- `[#]`: The per-group sequence number.
 
 ### Examples
 - `groupName1`
