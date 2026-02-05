@@ -1,5 +1,3 @@
-## Updating
-
 SSMS EnvTabs checks for updates when SSMS launches. If an update is available, a dialog appears with options to install, view release notes, or defer.
 
 ![Update dialog](images/install.png)
