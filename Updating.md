@@ -10,7 +10,7 @@ SSMS EnvTabs checks for updates when SSMS launches. If an update is available, a
 
 ### Check for updates anytime
 
-You can manually check for updates at any time by selecting **Tools → Check for Updates**.
+You can manually check for updates at any time from the **EnvTabs** button group using **Check for Updates**.
 
 ![Tools menu button](images/tools-buttons.png)
 

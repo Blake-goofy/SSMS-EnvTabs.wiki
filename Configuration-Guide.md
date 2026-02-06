@@ -1,5 +1,6 @@
 The configuration file is located at `%USERPROFILE%\Documents\SSMS EnvTabs\TabGroupConfig.json`.
-Open it via **Tools** > **EnvTabs: Configure Rules...**.
+
+Open it from the **EnvTabs** button group using **Tab Config**.
 
 ![EnvTabs: Configure Rules...](./images/tools-buttons.png)
 
@@ -7,6 +8,8 @@ Open it via **Tools** > **EnvTabs: Configure Rules...**.
 
 *   **[Group Rules](Group-Rules)**: Defining server/database patterns, priorities, and colors.
 *   **[Tab Text Settings](Tab-Text-Settings)**: Recommended SSMS settings for cleaner tabs.
+*   **[Tab Appearance](Tab-Appearance)**: How tab names are formatted for new vs saved queries.
+*   **[Configuration Prompts](Configuration-Prompts)**: Prompts and warnings you may see.
 *   **[Troubleshooting](Troubleshooting)**: Logging and common issues.
 
 ## Global Settings
@@ -23,41 +26,10 @@ Open it via **Tools** > **EnvTabs: Configure Rules...**.
 | `enableUpdateChecks` | Bool | Checks GitHub Releases for new versions and notifies you in SSMS. |
 | `enableLogging` | Bool | Enables debug logging to troubleshoot issues. |
 | `newQueryRenameStyle` | String | Format for renaming **new/unsaved** query tabs. Supports `[groupName]` and `[#]` placeholders. |
+| `savedFileRenameStyle` | String | Format for renaming **saved** query tabs. Supports `[filename]`, `[groupName]`, `[server]`, `[db]`. |
+| `suggestedGroupNameStyle` | String | Format for suggested group names during auto-configuration. Supports `[server]`, `[db]`. |
 
-## New Query Rename Style
+## Details
 
-Use `newQueryRenameStyle` to control how new/unsaved tabs are named. The following tokens are supported:
-
-- `[groupName]`: The matched group name.
-- `[#]`: The per-group sequence number.
-
-### Examples
-- `groupName1`
-```json
-{
-	"newQueryRenameStyle": "[groupName][#]"
-}
-```
-- `1. groupName`
-```json
-{
-	"newQueryRenameStyle": "[#]. [groupName]"
-}
-```
-
-## Prompts
-
-### Server Alias
-When connecting to a new server, you may see this prompt:
-
-![Server Alias Prompt](./images/server-alias-prompt.png)
-
-### New Rule Created
-Next, you will be prompted to edit when a new rule is automatically created.
-
-![Auto-Configuration Prompt](./images/config-prompt-colors.png)
-
-### Color Already Assigned Warning
-If you try to assign a color index that is already used by another connection group, EnvTabs will warn you so you can decide whether to reuse the color or adjust your rules.
-
-![Color Already Assigned Warning](./images/already-assigned.png)
+- See **[Tab Appearance](Tab-Appearance)** for examples and token reference.
+- See **[Configuration Prompts](Configuration-Prompts)** for prompt and warning details.

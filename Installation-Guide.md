@@ -25,5 +25,5 @@ OR use the settings within the document window:
 
 ## Verification
 
-1. Go to **Tools** > **EnvTabs: Configure Rules...**.
+1. Open **Configure Rules** from the **EnvTabs** button group.
 2. If the configuration file opens, the extension is active.

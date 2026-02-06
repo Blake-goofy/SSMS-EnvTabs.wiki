@@ -39,7 +39,7 @@ If you have successfully installed the extension but are experiencing issues, pl
 
 **Important**: Logging is disabled by default to improve performance. You must enable it in your configuration file.
 
-1.  Open your configuration: **Tools** > **EnvTabs: Configure Rules...**.
+1.  Open your configuration from the **EnvTabs** button group using **Configure Rules**.
 2.  In the JSON file, ensure `"enableLogging": true`.
 3.  Reproduce the issue.
 4.  Inspect the log file at `%LocalAppData%\SSMS EnvTabs\runtime.log`.
