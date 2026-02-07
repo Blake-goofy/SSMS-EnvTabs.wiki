@@ -16,8 +16,7 @@ Use the SSMS Tools menu to enable or disable the EnvTabs custom menu group.
 
 Once the EnvTabs menu group is enabled, you can customize which buttons appear in the group.
 
-1. Open Tools > Customize.
-2. Select the EnvTabs group.
-3. Use the Add or Remove Buttons list to toggle specific commands.
+1. Press the `...` on the EnvTabs menu group.
+2. Use `Add or Remove Buttons` to toggle specific commands.
 
 ![Add or remove buttons](images/addOrRemoveButtons.png)
