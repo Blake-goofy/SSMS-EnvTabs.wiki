@@ -10,6 +10,7 @@ Welcome to the SSMS EnvTabs Wiki.
 - **[Tab Text Settings](Tab-Text-Settings)**: How to clean up tab text.
 - **[Tab Appearance](Tab-Appearance)**: Customizing tab naming for new vs saved queries.
 - **[Configuration Prompts](Configuration-Prompts)**: Prompts and warnings you may see.
+- **[Tools Menu and Buttons](Tools-Menu-Buttons)**: Show or hide the EnvTabs menu group and buttons.
 - **[Color Reference](Color-Reference)**: List of available colors (0-15).
 - **[Wildcard Patterns](Wildcard-Patterns)**: Matching syntax.
 - **[How it Works](How-it-works)**: Technical details.
