@@ -2,7 +2,7 @@ The configuration file is located at `%USERPROFILE%\Documents\SSMS EnvTabs\TabGr
 
 Open it from the **EnvTabs** button group using **Tab Config**.
 
-![EnvTabs: Configure Rules...](./images/tools-buttons.png)
+![tools buttons](./images/tools-buttons.png)
 
 ## Documentation Sections
 
