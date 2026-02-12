@@ -11,19 +11,10 @@
 4. Click **Install**.
 5. Restart SSMS.
 
-## Post-Installation Configuration
-
-**IMPORTANT:** For tab coloring to work, you must enable "Color document tabs by regular expression" in SSMS options.
-
-1. Go to **Tools** > **Options**.
-2. Navigate to **Environment** > **Tabs and Windows**.
-3. Check **Color document tabs by regular expression**.
-
-OR use the settings within the document window:
-
-![Enable Regex Coloring](./images/regular-expressions-tabs.png)
-
 ## Verification
 
-1. Open **Configure Rules** from the **EnvTabs** button group.
-2. If the configuration file opens, the extension is active.
+1. Verify the **Tab Config** button from the **EnvTabs** group exists.
+
+![tools buttons](./images/tools-buttons.png)
+
+2. If you don't see the new button group, follow the steps on [Tools Menu Buttons](https://github.com/Blake-goofy/SSMS-EnvTabs/wiki/Tools-Menu-Buttons) to enable.
