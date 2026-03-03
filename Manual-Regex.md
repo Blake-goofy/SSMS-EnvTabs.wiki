@@ -14,21 +14,14 @@ Add entries under `manualRegexLines` in `TabGroupConfig.json`.
 ## Example
 
 ```json
-{
   "manualRegexLines": [
     {
-      "groupName": "Special Files",
-      "pattern": "(?:^|[\\/])README\\.sql$",
-      "priority": 5,
-      "colorIndex": 2
-    },
-    {
-      "groupName": "Adhoc Scratch",
-      "pattern": "(?:^|[\\/])Scratch_.*\\.sql$",
-      "priority": 25
+      "colorIndex": 4,
+      "groupName": "Non-SQL File",
+      "pattern": "(?i)^(?!.*\\.sql$).*",
+      "priority": 5
     }
   ]
-}
 ```
 
 ## Notes
