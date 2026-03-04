@@ -3,15 +3,15 @@ EnvTabs lets you control how query tabs are named for **new** (unsaved) and **sa
 ## Overview
 
 - **New/unsaved query tabs** use `newQueryRenameStyle`.
-- **Saved query tabs** use `savedFileRenameStyle`.
+- **Saved/renamed query tabs** use `savedFileRenameStyle`.
 - **Suggested group names** (during auto-configure) use `suggestedGroupNameStyle`.
 
 ## New vs Saved Queries
 
-EnvTabs treats tabs differently based on whether the query is a **new/unsaved** temp file (e.g., `SQLQueryX.sql`) or a **saved** file on disk:
+EnvTabs treats tabs differently based on whether the query is a **new/unsaved** temp file (e.g., `SQLQueryX.sql`) or a **saved/renamed** tab:
 
 - **New/unsaved** → renamed using `newQueryRenameStyle`.
-- **Saved** → renamed using `savedFileRenameStyle`.
+- **Saved/renamed** → renamed using `savedFileRenameStyle`.
 
 This keeps your work-in-progress tabs concise while preserving meaningful file names for saved scripts.
 
@@ -46,6 +46,7 @@ Supported tokens:
 
 - `[filename]` — file name without extension
 - `[groupName]` — matched group name
+- `[serverAlias]` — configured alias for server
 - `[server]` — connected server name
 - `[db]` — connected database name
 
@@ -68,7 +69,7 @@ Examples:
 ![Example: [groupName] ([server]/[db])](images/groupName%20(serverdb).png)
 ```json
 {
-  "savedFileRenameStyle": "[groupName] ([server]/[db])"
+  "savedFileRenameStyle": "[groupName] ([serverAlias]/[db])"
 }
 ```
 
@@ -78,7 +79,8 @@ When `autoConfigure` is enabled, EnvTabs proposes a default group name for the r
 
 Supported tokens:
 
-- `[server]` — connected server name (or alias if assigned)
+- `[serverAlias]` — server alias if configured (otherwise, server)
+- `[server]` — connected server name
 - `[db]` — connected database name
 
 Example:
@@ -86,7 +88,7 @@ Example:
 ![Example: [server] [db]](images/suggestName.png)
 ```json
 {
-  "suggestedGroupNameStyle": "[server] [db]"
+  "suggestedGroupNameStyle": "[serverAlias] [db]"
 }
 ```
 

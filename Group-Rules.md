@@ -6,7 +6,7 @@ Each rule in the `groups` array has the following properties:
 
 | Field | Description |
 |---|---|
-| `groupName` | The prefix used for the tab name (e.g., "Prod"). Tabs will be renamed to `[GroupName]-#`. |
+| `groupName` | A name to identify the group. See [Tab-Appearance](Tab-Appearance).|
 | `server` | The server name pattern to match. SQL LIKE syntax is supported (e.g., `%` wildcard). See [Wildcard Patterns](Wildcard-Patterns). |
 | `database` | The database name pattern to match. |
 | `priority` | Evaluation order. **Lower numbers match first.** |

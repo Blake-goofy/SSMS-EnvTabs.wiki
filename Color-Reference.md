@@ -22,9 +22,8 @@ SSMS EnvTabs supports 16 distinct colors for tab grouping. You can assign these 
 | **13** | Dark Brown | `#946a5b` | 148, 106, 91 |
 | **14** | Blue | `#6a8ec6` | 106, 142, 198 |
 | **15** | Pink | `#e0a3a5` | 224, 163, 165 |
+| **-1** | Random | `?` | ? |
+| **null** | None | | |
 
-## Usage Tips
+> **Note:** -1 will choose a random color, and the color of the group changes every time you open a new tab.
 
-- **-1**: Use `-1` for "Random" color assignment.
-- **Environment Grouping**: Consider assigning specific colors to environment types (e.g., Prod, QA, Dev) to quickly identify connection context.
-- **Accessibility**: When selecting colors, consider contrast against your SSMS theme (Light or Dark) and potential color vision deficiencies.

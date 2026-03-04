@@ -4,7 +4,7 @@ For the cleanest tab appearance, it is recommended to disable the extra status t
 
 1.  Go to **Tools** > **Options**.
 2.  Navigate to **Text Editor** > **Editor Tab and Status Bar**.
-3.  Scroll down to the **Tab Text** section.
-4.  Set all options (Include database name, Include login name, etc.) to **False**.
+3.  Click `Editor Tab and Status Bar` link on the right.
+4.  Set all options **except** `Include file name` to **False**.
 
 ![Tab Text Settings](./images/tab-text-settings.png)

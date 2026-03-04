@@ -10,7 +10,6 @@ Notes:
 
 - Only `%` is treated as a wildcard.
 - Patterns without `%` are treated as exact matches (case-insensitive).
-- `_` is treated as a literal underscore (not a single-character wildcard).
 
 ## Common Patterns
 

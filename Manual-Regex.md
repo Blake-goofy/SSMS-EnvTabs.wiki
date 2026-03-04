@@ -6,7 +6,7 @@ Add entries under `manualRegexLines` in `TabGroupConfig.json`.
 
 | Field | Description |
 |---|---|
-| `groupName` | Optional label for your reference. |
+| `groupName` | A name to identify the group. See [Tab-Appearance](Tab-Appearance). |
 | `pattern` | **Required.** The raw regex line to insert into `ColorByRegexConfig.txt`. |
 | `priority` | Write order in `ColorByRegexConfig.txt`. **Lower numbers are written earlier.** This affects SSMS regex evaluation order, not whether EnvTabs writes the line. Default is `50`. |
 | `colorIndex` | Optional color ID (0-15). When set, EnvTabs adjusts the regex so the tab uses that color. See [Color Reference](Color-Reference). |

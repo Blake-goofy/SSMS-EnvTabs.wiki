@@ -2,7 +2,7 @@ The configuration file is located at `%USERPROFILE%\Documents\SSMS EnvTabs\TabGr
 
 Open it from the **EnvTabs** button group using **Tab Config**.
 
-![tools buttons](./images/tools-buttons.png)
+![EnvTabs buttons](./images/EnvTabs-buttons.png)
 
 ## Documentation Sections
 
@@ -16,18 +16,21 @@ Open it from the **EnvTabs** button group using **Tab Config**.
 
 | Setting | Type | Description |
 |---|---|---|
-| `enableAutoRename` | Bool | Auto-renames **new/unsaved** query tabs (temporary `SQLQueryX.sql`) using `newQueryRenameStyle`. |
-| `enableAutoColor` | Bool | Colors tabs based on rules (requires SSMS 22.0+). |
-| `autoConfigure` | String | Auto-create rules for new connections: `"off"`, `"server"`, `"server db"`. |
+| `enableLogging` | Bool | Enables debug logging to troubleshoot issues. |
+| `enableVerboseLogging` | Bool | Even more logs! |
+| `enableAutoRename` | Bool | Auto-renames query tabs. |
+| `enableAutoColor` | Bool | Colors tabs based on rules. |
 | `enableConfigurePrompt` | Bool | Prompt to edit config after auto-creating a rule. |
 | `enableConnectionPolling` | Bool | Polls SSMS for connection changes so tabs update when you switch databases/servers. |
-| `enableColorWarning` | Bool | Shows a warning when tab coloring is disabled or unsupported. |
+| `enableColorWarning` | Bool | Shows a warning when tab coloring is already in use. |
 | `enableServerAliasPrompt` | Bool | Prompts to add a server alias when connecting to a new server. |
 | `enableUpdateChecks` | Bool | Checks GitHub Releases for new versions and notifies you in SSMS. |
-| `enableLogging` | Bool | Enables debug logging to troubleshoot issues. |
-| `newQueryRenameStyle` | String | Format for renaming **new/unsaved** query tabs. Supports `[groupName]` and `[#]` placeholders. |
-| `savedFileRenameStyle` | String | Format for renaming **saved** query tabs. Supports `[filename]`, `[groupName]`, `[server]`, `[db]`. |
+| `autoConfigure` | String | Auto-create rules for new connections: `"off"`, `"server"`, `"server db"`. |
+| `newQueryRenameStyle` | String | Format **new/unsaved** tabs. Supports `[serverAlias]`, `[server]`, `[db]`, `[groupName]` and `[#]` placeholders. |
 | `suggestedGroupNameStyle` | String | Format for suggested group names during auto-configuration. Supports `[server]`, `[db]`. |
+| `savedFileRenameStyle` | String | Format **saved/renamed** tabs. Supports `[filename]`, `[groupName]`, `[serverAlias]`, `[server]`, `[db]`. |
+| `enableRemoveDotSql` | Bool | Removes `.sql` from tab name. |
+
 
 ## Details
 
