@@ -1,10 +1,9 @@
 ## Tabs Not Renaming
 
 1.  **Check `enableAutoRename`**: Ensure it is `true` in config.
-2.  **Unsaved Files Only**: Only `SQLQueryX.sql` tabs are renamed to prevent overwriting filenames.
-3.  **Check Rules**: Ensure your server/database matches a rule. Try a catch-all (`%`) rule with priority 100.
-4.  **Priorities**: Lower numbers match first.
-5.  **JSON Syntax**: Validate your JSON file for errors.
+2.  **Check Rules**: Ensure your server/database matches a rule. Try a catch-all (`%`) rule with priority 999.
+3.  **Priorities**: Lower numbers match first.
+4.  **JSON Syntax**: Validate your JSON file for errors.
 
 ## Colors Not Showing
 
