@@ -35,4 +35,3 @@ Open it from the **EnvTabs** button group using **Tab Config**.
 ## Details
 
 - See **[Tab Appearance](Tab-Appearance)** for examples and token reference.
-- See **[Configuration Prompts](Configuration-Prompts)** for prompt and warning details.
