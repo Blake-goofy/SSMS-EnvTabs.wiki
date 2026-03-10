@@ -24,6 +24,14 @@ C:\Users\<user>\AppData\Local\Microsoft\SSMS\22.0_<id>\Extensions
 ![Install](./images/install.png)
 ![Install Complete](./images/installComplete.png)
 
+## Verification
+
+1. Verify the **EnvTabs** button group exists.
+
+![EnvTabs buttons](images/EnvTabs-buttons.png)
+
+2. If you don't see the new button group, follow the steps on [Tools Menu Buttons](Tools-Menu-Buttons) to enable.
+
 # Removal
 
 To uninstall the extension:
