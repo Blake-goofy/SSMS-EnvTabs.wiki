@@ -8,7 +8,7 @@ No administrative permissions are required.
 
 > [!WARNING]  
 > # Setup required for tab renaimg
-> Please see [Tab Text Settings](./Tab-Text-Settings.md) guide if you plan on using tab renaming feature.
+> Please see [Tab Text Settings](./Tab-Text-Settings) guide if you plan on using tab renaming feature.
 
 After installation, the extension is located in:
 
