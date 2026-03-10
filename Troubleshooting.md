@@ -1,8 +1,8 @@
 ## Tabs Not Renaming
 
-1.  **Check `enableAutoRename`**: Ensure it is `true` in config.
-2.  **Check Rules**: Ensure your server/database matches a rule. Try a catch-all (`%`) rule with priority 999.
-3.  **Priorities**: Lower numbers match first.
+1.  Follow [Tab Text Settings](./Tab-Text-Settings) guide.
+2.  **Check `enableAutoRename`**: Ensure it is `true` in config.
+3.  **Check Rules**: Ensure your server/database matches a rule.
 4.  **JSON Syntax**: Validate your JSON file for errors.
 
 ## Colors Not Showing
