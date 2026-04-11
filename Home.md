@@ -40,6 +40,10 @@ To uninstall the extension:
 2. Run the following command:
 
 ``` powershell
+& "C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\IDE\VSIXInstaller.exe" /u:SSMS_EnvTabs
+```
+If you have a version below v2.1 installed then use:
+``` powershell
 & "C:\Program Files\Microsoft SQL Server Management Studio 22\Release\Common7\IDE\VSIXInstaller.exe" /u:SSMS_EnvTabs.20d4f774-2a12-403b-a25d-1ce263e878d7
 ```
 
