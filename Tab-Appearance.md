@@ -21,7 +21,11 @@ This keeps your work-in-progress tabs concise while preserving meaningful file n
 
 Supported tokens:
 
+- `[filename]` — query name captured from SSMS
 - `[groupName]` — matched group name
+- `[serverAlias]` — configured alias for server
+- `[server]` — connected server name
+- `[db]` — connected database name
 - `[#]` — per-group sequence number
 
 Examples:
@@ -49,6 +53,7 @@ Supported tokens:
 - `[serverAlias]` — configured alias for server
 - `[server]` — connected server name
 - `[db]` — connected database name
+- `[#]` — per-group sequence number
 
 Examples:
 

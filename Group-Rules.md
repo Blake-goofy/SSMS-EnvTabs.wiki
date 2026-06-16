@@ -2,7 +2,7 @@ Rules determine how tabs are grouped, named, and colored. You define these in yo
 
 ## Rule Structure
 
-Each rule in the `groups` array has the following properties:
+Each rule in the `connectionGroups` array has the following properties:
 
 | Field | Description |
 |---|---|
@@ -16,7 +16,7 @@ Each rule in the `groups` array has the following properties:
 
 ```json
 {
-  "groups": [
+  "connectionGroups": [
     {
       "groupName": "Prod",
       "server": "%PROD%",
